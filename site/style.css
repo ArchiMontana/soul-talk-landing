@@ -117,7 +117,8 @@ body { background: #10080d; }
 h1 { font-size: clamp(43px, 7.5vw, 108px); }
 .halo { inset: -20%; box-shadow: none; background: radial-gradient(ellipse, #7a264044, transparent 67%); }
 .sparks { inset: -18%; width: 136%; height: 136%; }
-.constellation-ready .emblem-image { opacity: 0; }
+.constellation-ready .emblem-image { opacity: var(--logo-opacity, 1); }
+.constellation-ready .sparks { opacity: var(--canvas-opacity, 1); }
 .steps li { background: transparent; border: 0; padding: 0 20px 16px 0; }
 .section { padding-block: clamp(48px, 9vw, 112px); }
 .closing { border: 0; background: transparent; }

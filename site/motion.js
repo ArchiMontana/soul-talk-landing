@@ -75,6 +75,10 @@ function start() {
     const time = now * .001;
     const size = box.width;
     const stride = innerWidth < 760 ? 2 : 1;
+    const resolved = clamp((intro - .72) / .24) * (1 - clamp(progress / .22));
+    emblem.style.setProperty('--logo-opacity', resolved);
+    emblem.style.setProperty('--turn', (turn * 180 / Math.PI) + 'deg');
+    emblem.style.setProperty('--canvas-opacity', 1 - resolved * .92);
     ctx.clearRect(0, 0, width, height);
 
     let tone = -1;
