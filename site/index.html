@@ -8,6 +8,7 @@
   <meta name="description" content="Soul Talk — закрытое Telegram-сообщество в формате «Собеседник на час». Выберите собеседника для переписки, аудио- или видеозвонка.">
   <title>Soul Talk — Собеседник на час</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="motion.js"></script>
 </head>
 <body>
   <header class="wrap top">
@@ -25,14 +26,15 @@
         <a class="button" href="%%TELEGRAM_URL%%">Посмотреть анкеты в Telegram <span aria-hidden="true">↗</span></a>
         <p class="note">Переписка, аудио и видео · 18+</p>
       </div>
-      <figure class="scene">
-        <div class="orbit" aria-hidden="true">✦</div>
-        <div class="conversation">
-          <p class="bubble first">Можно просто поговорить?</p>
-          <p class="bubble second">Конечно. Как прошёл твой день?</p>
-        </div>
-        <figcaption>Пример диалога</figcaption>
+      <figure class="emblem">
+        <div class="halo" aria-hidden="true"></div>
+        <canvas class="sparks" aria-hidden="true"></canvas>
+        <img class="emblem-image" src="logo.png" width="640" height="640" alt="Soul Talk · Alpha Female" fetchpriority="high">
       </figure>
+    </section>
+    <section class="wrap dialogue" aria-label="Пример диалога">
+      <p class="bubble first">Можно просто поговорить?</p>
+      <p class="bubble second">Конечно. Как прошёл твой день?</p>
     </section>
 
     <section class="wrap section" id="format">
