@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: soul-talk-landing
+    runtime: static
+    buildCommand: >-
+      test -n "$TELEGRAM_URL" && mkdir -p dist && cp site/style.css dist/style.css && sed "s|%%TELEGRAM_URL%%|$TELEGRAM_URL|g" site/index.html > dist/index.html
+    staticPublishPath: ./dist
+    envVars:
+      - key: TELEGRAM_URL
+        sync: false
